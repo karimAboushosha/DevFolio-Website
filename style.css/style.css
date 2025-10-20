@@ -1,0 +1,718 @@
+/* Start of general Styling */
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --main-color:hsl(212, 100%, 50%);
+
+}
+
+
+/* end of general Styling */
+
+/* Start of Arrow Up */
+.arrow-up{
+    position: fixed;
+    right: 15px;
+    bottom: 15px;
+    z-index: 500;
+    background: #0078ff;
+    width: 40px;
+    height: 40px;
+    border-radius: 50px;
+}
+
+/* End of Arrow Up */
+
+/* Start of Nav Styling */
+nav{
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+nav .navbar-brand{
+    color: white;
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}   
+
+nav .navbar-brand:hover{
+    color: white;
+}
+
+nav .navbar-nav .nav-link.active,nav .navbar-nav .nav-link, .navbar-nav .nav-link.show{
+    color: white;
+    text-transform: uppercase;
+    margin-left: 18px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+
+} 
+
+@media screen and (min-width:992px){
+    .navbar-nav .nav-item .nav-link{
+        position: relative;
+    }
+    .navbar-nav .nav-item .nav-link::before{
+        content: "";
+        position: absolute;
+        height: 1px;
+        width: 0;
+        left: 8%;
+        bottom: 0px; 
+        background-color: white;
+        transition: 0.5s all;
+    }
+    
+    .navbar-nav .nav-item .nav-link:hover::before{
+        width: 65%;
+    }
+    
+    .navbar-nav .nav-item .nav-link.active::before {
+        width: 65%;
+    }
+
+}
+@media screen and (max-width:991px){
+    .nav .navbar-nav .nav-link.active:hover,nav .navbar-nav .nav-link:hover, .navbar-nav .nav-link.show:hover{
+        color: var(--main-color);
+    }    
+}
+
+/* end of Nav Styling */
+
+/* Start of Home Styling */
+#home{
+    background-image: url(../Images/hero-bg.jpg) ;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-color: rgba(0, 0, 0, 0.956);
+    background-attachment: fixed;
+}
+#home .layer{
+    background-color: rgba(0, 0, 0, 0.497);
+   top: 0;
+   right: 0;
+   left: 0;
+   bottom: 0;
+}
+#home .home-title h1{
+    font-size: 4.5rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+#home .home-title p{
+    font-size: 2.5rem;
+    font-weight: 600;
+    line-height: 2.5;
+
+}
+.home-title p::after{
+    content: " |";
+    animation: title 6s infinite;
+
+}
+
+@keyframes title {
+    0% { content: " D|"; }
+    2% { content: " De|"; }
+    4% { content: " Des|"; }
+    6% { content: " Desi|"; }
+    8% { content: " Desig|"; }
+    10% { content: " Design|"; }
+    12% { content: " Designe|"; }
+    14% { content: " Designer|"; }
+
+    /* Pause on Designer */
+    18% { content: " Designer|"; }
+
+    /* Deleting Designer */
+    20% { content: " Designe|"; }
+    22% { content: " Design|"; }
+    24% { content: " Desig|"; }
+    26% { content: " Desi|"; }
+    28% { content: " Des|"; }
+    30% { content: " De|"; }
+    32% { content: " D|"; }
+    34% { content: " |"; }
+
+    /* Developer */
+    36% { content: " D|"; }
+    38% { content: " De|"; }
+    40% { content: " Dev|"; }
+    42% { content: " Deve|"; }
+    44% { content: " Devel|"; }
+    46% { content: " Develo|"; }
+    48% { content: " Develop|"; }
+    50% { content: " Develope|"; }
+    52% { content: " Developer|"; }
+
+    /* Pause on Developer */
+    56% { content: " Developer|"; }
+
+    /* Deleting Developer */
+    58% { content: " Develope|"; }
+    60% { content: " Develop|"; }
+    62% { content: " Develo|"; }
+    64% { content: " Devel|"; }
+    66% { content: " Deve|"; }
+    68% { content: " Dev|"; }
+    70% { content: " De|"; }
+    72% { content: " D|"; }
+    74% { content: " |"; }
+
+    /* Freelancer */
+    76% { content: " F|"; }
+    77% { content: " Fr|"; }
+    78% { content: " Fre|"; }
+    79% { content: " Free|"; }
+    80% { content: " Freel|"; }
+    81% { content: " Freela|"; }
+    82% { content: " Freelan|"; }
+    83% { content: " Freelanc|"; }
+    84% { content: " Freelance|"; }
+    85% { content: " Freelancer|"; }
+
+    /* Pause on Freelancer */
+    88% { content: " Freelancer|"; }
+
+    /* Deleting Freelancer */
+    89% { content: " Freelance|"; }
+    90% { content: " Freelanc|"; }
+    91% { content: " Freelan|"; }
+    92% { content: " Freela|"; }
+    93% { content: " Freel|"; }
+    94% { content: " Free|"; }
+    95% { content: " Fre|"; }
+    96% { content: " Fr|"; }
+    97% { content: " F|"; }
+    98% { content: " |"; }
+
+    /* Photographer */
+    99% { content: " P|"; }
+    100% { content: " Ph|"; }
+
+
+}
+/* end of Home Styling */
+
+/* Start of About Styling */
+.about{
+    background-color: #F5F5F5;
+    padding-top: 70px;
+}
+.about .about-us{
+  padding: 70px 40px;  
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
+}
+.about .about-me-info p{
+    font-size: 1.25rem;
+    font-weight: 300;
+
+}
+.about .about-me-info h2{
+    position: relative;
+    margin-bottom:50px;
+}
+.about .about-me-info h2::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -12px;
+    width:100px;
+    height: 3px;
+    background-color: var(--main-color);
+}
+/* end of About Styling */
+
+
+
+/* Start of Services Styling */
+.services-section{
+    background-color: #F5F5F5;
+
+}
+.services-section .services-title h2{
+    font-size: 3rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.services-section .services-title{
+    display: inline-block;
+}
+
+.services-section .services-title p{
+    color: #4e4e4e;
+    position: relative;
+    
+    }
+
+.services-section .services-title p::after{
+    content: "";
+    position: absolute;
+    height: 5px;
+    width: 10%;
+    left: 50%;
+    transform: translatex(-50%);
+    right: 0;
+    bottom: 25px;
+    background-color: var(--main-color);
+
+}
+.services-section .services-text-icon{
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
+}
+
+.services-section .services-text-icon .services-text h3{
+    font-size: 22.4px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 1.2;
+    margin-top: 0;
+}
+
+.services-section .services-text-icon .services-icon{
+        box-shadow: 0 0 0 10px #0078ff;
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        position: relative;
+        transition: all 0.5s;
+
+}
+
+.services-section .services-text-icon .services-icon i{
+    font-size: 40px;
+    position: absolute;
+    top: 55%;
+    transform: translatey(-55%);
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+}
+.services-section .services-text-icon .services-icon:hover{
+    background-color: var(--main-color);
+    color: white;
+    box-shadow: 0 0 0 10px #cde1f8;
+}
+
+/* end of Services Styling */
+
+
+
+/* Start of Statistics Styling */
+
+.statistics-section{
+    /* height: 400px; */
+    position: relative;
+}
+
+.statistics-section .statistics-img{
+    background-image: url(../Images/counters-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;  
+    z-index: -2; 
+}
+
+.statistics-section .layer{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color:#0077ffa2;
+    z-index: -1;
+}
+
+.statistics-section .row{
+    padding-block: 80px;
+}
+
+/* end of Statistics Styling */
+
+/* Start of Portifolio Styling */
+.portifolio-section{
+    background-color: #F5F5F5;
+}
+
+
+.portifolio-section .portfolio-title h2{
+    font-size: 3rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.portifolio-section .portfolio-title{
+    display: inline-block;
+}
+
+.portifolio-section .portfolio-title p{
+    color: #4e4e4e;
+    position: relative;
+    
+    }
+
+.portifolio-section .portfolio-title p::after{
+    content: "";
+    position: absolute;
+    height: 5px;
+    width: 3%;
+    left: 50%;
+    transform: translatex(-50%);
+    right: 0;
+    bottom: 25px;
+    background-color: var(--main-color);
+
+}
+
+.portifolio-section .div-portifolio{
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
+}
+
+.portifolio-section .div-portifolio .portfolio-text h5{
+    font-size: 1.2rem;
+    color:#1e1e1e;
+    font-weight: 500;
+    line-height: 1.2;
+}
+.portifolio-section .div-portifolio .portfolio-text p{
+    font-size: 0.8rem;
+    color:#4e4e4e;
+
+}
+.portifolio-section .div-portifolio .portfolio-img img{
+    cursor: pointer;
+    transition: all 1s;
+}
+.portifolio-section .div-portifolio .portfolio-img:hover img{
+    transform: scale(1.25);
+}
+
+.portifolio-section .div-portifolio .portfolio-icon i{
+    cursor: pointer;
+}
+
+.portfolio-img-icon{
+    background-color: white;
+}
+
+/* end of Portifolio Styling */
+
+
+/* Start of Slider Styling */
+
+.slider-section{
+    position: relative; 
+}
+.slider-section .slider-img{
+    background-image: url('../Images/overlay-bg.jpg');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: -2;  
+}
+.slider-section .layer{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #0077ffad;
+    z-index: -1;
+}
+
+.slider-section .carousel{
+    padding-block: 100px;
+    transform: translateY(-15%);
+}
+
+/* End of Slider Styling */
+
+/* Start of blog Styling */
+
+.blog-section{
+    background-color: #F5F5F5;
+}
+
+.blog-section .blog-title h2{
+    font-size: 3rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.blog-section .blog-title{
+    display: inline-block;
+}
+
+.blog-section .blog-title p{
+    color: #4e4e4e;
+    position: relative;
+    
+    }
+
+.blog-section .blog-title p::after{
+    content: "";
+    position: absolute;
+    height: 5px;
+    width: 3%;
+    left: 50%;
+    transform: translatex(-50%);
+    right: 0;
+    bottom: 25px;
+    background-color: var(--main-color);
+
+}
+
+.blog-section .blog{
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
+    border-radius: 10px;
+    border: solid 1px rgb(223, 223, 223);
+    background-color: white;
+    
+}
+
+
+.blog-section .blog .small-title p{
+    left: 50%;
+    bottom:-28px;
+    transform: translateX(-50%);
+    padding: 5px 15px 5px;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    font-weight: 500;
+}
+
+.blog-section .blog .blog-text h3{
+    font-size: 20px;
+    color:#1e1e1e;
+    font-weight: 500;
+    line-height: 1.2;
+}
+.blog-section .blog .blog-text p{
+    font-size: 1rem;
+    color:#4e4e4e;
+}
+.blog-section .blog .blog-authorandtime{
+    background-color: #F5F5F5;
+}
+.blog-section .blog-authorandtime img{
+    width: 35px;
+    border-radius: 50%;
+}
+.blog-section .blog .blog-img img{
+    cursor: pointer;
+}
+
+/* end of blog Styling */
+
+
+/* Start of contact Styling */
+
+.contact-section{
+    position: relative;
+    padding: 120px 0 40px;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
+
+}
+.contact-section .contact-img{
+    background-image: url('../Images/overlay-bg.jpg');
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: -2;
+
+}
+.contact-section .layer{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: #0077ffa9;
+    z-index: -1;
+}
+.contact-section .container {
+    z-index: 0;
+}
+
+.contact-section .inner h2{
+    position: relative;
+    margin-bottom:50px;
+}
+.contact-section .inner h2::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -12px;
+    width:100px;
+    height: 3px;
+    background-color: var(--main-color);
+}
+
+.contact-section .row .contact-form input, .contact-section .row .contact-form textarea{
+    border: 1px solid rgba(128, 128, 128, 0.342);
+    color: grey;
+    font-size: 14px;
+}
+.contact-section .row .contact-form button{
+    font-size: 19.2px;
+    padding: 10px 24px;
+    background-color: var(--main-color);
+    color: white;
+    border-radius: 50px;
+    border:none;
+    transition: all 0.5s;
+}
+
+
+.contact-section .row .contact-form button:hover {
+    box-shadow: 0 0 0 4px #cde1f8;
+    background-color: #3393ff;
+}
+.contact-section .row .contact-form input:focus, .contact-section .row .contact-form textarea:focus{
+    box-shadow: 0 0 0 4px #cde1f8;
+    outline: none;
+    border: solid 1px #0077ff;
+}
+.contact-section .inner p{
+    font-size: 1.25rem;
+    font-weight: 300;
+    margin-bottom: 1rem;
+    color:#212529;
+}
+
+.contact-section .inner a, .contact-section .inner h4{
+    text-decoration: none;
+    color:#212529;
+}
+.contact-section .social-contact .social-icon-contact{
+    position: relative;
+    border: 3px solid #0077ff;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    margin: 0 5px;
+    transition: 0.5s all;
+}
+.contact-section .social-contact .social-icon-contact:hover{
+    border: none;
+    box-shadow: 0 0 0 4px #cde1f8;
+    background-color: #3393ff; 
+    color: white;
+
+}
+.contact-section .social-contact .social-icon-contact i{
+    font-size: 20px;
+    position: relative;
+    top: 25%;
+    left: 30%;
+    right: 0;
+    bottom: 0;
+    justify-content: center;
+    align-items: center;
+}
+
+/* end of contact Styling */
+
+
+/* Start of footer Styling */
+
+.footer-section{
+        background-color:#0062d3;
+    }
+/* end of footer Styling */
+
+
+/* Start of Portfolio-Page Styling */
+
+.portfolio nav{
+    background-color:transparent
+}
+
+.breadcrump-section{
+    padding: 150px 0;
+    background-color: #007bffaa;
+    position: relative;
+}
+
+.breadcrump-section::after{
+    content: "";
+    background-image: url('../Images/overlay-bg.jpg');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    z-index: -01;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.portfolio .bread{
+
+}
+
+.portfolio .bread-title h2{
+    font-size: 56px;
+    font-weight: 600;
+    color:white;
+    text-transform: uppercase;
+}
+
+.product-section{
+    background-color: #F5F5F5;
+}
+
+.product .project-information{
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
+}
+.product .project-information h3{
+    border-bottom: solid 1px rgb(238, 236, 236);
+    font-size: 22px;
+    color: #1e1e1e;
+    font-weight: 700;
+
+}
+
+.product-section .product .project-information p{
+    line-height: 1;
+    color: #4e4e4e;
+    font-size: 15px;
+}
+
+.product-section .product .example{
+    font-size: 26px;
+    color:#1e1e1e;
+    font-weight: 700;
+}
+
+.product-section .product .example2{
+    color: #4e4e4e;
+}
+
+
+
+
+/* end of Portfolio-Page Styling */
